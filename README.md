@@ -2,7 +2,7 @@
 
 **Senior Full-Stack Software Engineer** · Nairobi, Kenya
 
-I have 13+ years of experience shipping production software end to end, from architecture and database design to APIs, web front ends and Android apps. I build enterprise systems at the **Kenya Tea Development Agency (KTDA)**, where I lead SAP workflow development and build integrations used across 70 tea factories. I'm also the founder and sole engineer of **RealProperty**, a multi-tenant property-management SaaS.
+I have 13+ years of experience shipping production software end to end, from architecture and database design to APIs, web front ends and Android apps. I build enterprise systems at the **Kenya Tea Development Agency (KTDA)**, where I lead SAP workflow development and build integrations used across 70 tea factories. I'm also the founder and sole engineer of [**RealSys Property**](https://github.com/MochamaB/realsys-property), a multi-tenant property-management SaaS.
 
 ---
 
@@ -17,7 +17,7 @@ I have 13+ years of experience shipping production software end to end, from arc
 
 | Project | What it is | Stack |
 |---|---|---|
-| **RealProperty** | Multi-tenant property-management SaaS: agency onboarding, tenant portals, maintenance and expense workflows, subscriptions and billing, 2FA and role-based permissions | NestJS, Prisma, PostgreSQL, Redis, Next.js |
+| [**RealSys Property**](https://github.com/MochamaB/realsys-property) · [website](https://www.realsysproperty.com) | Property-management SaaS for Kenya: M-Pesa rent collection, landlord and tenant portals, statements and accounting, and a listings website for each agency | NestJS, Prisma, PostgreSQL, Redis, Next.js |
 | [**eBoard**](https://github.com/MochamaB/eboard) · [live demo](https://fluffy-figolla-d431b6.netlify.app/ktda-ms/) | Board meeting management: scheduling, agendas, approvals, documents and a meeting room | React 19, TypeScript, Ant Design, TanStack Query |
 | [**MRIV**](https://github.com/MochamaB/MRIV) | Material requisition and issue system for inventory | ASP.NET Core MVC, EF Core, SQL Server |
 | [**Intern Recruitment**](https://github.com/MochamaB/Intern-Recruitment) | Intern recruitment workflow system | ASP.NET Core MVC, SQL Server |
